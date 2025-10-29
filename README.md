@@ -6,7 +6,7 @@ A modern, responsive portfolio website built with cutting-edge web technologies 
 
 ## 🚀 Live Demo
 
-Check out the live demo: [Live Demo](https://your-demo-url-here.com)
+Check out the live demo: [Live Demo](https://start-up-jade-nine.vercel.app/)
 
 ## ✨ Features
 
@@ -18,7 +18,8 @@ Check out the live demo: [Live Demo](https://your-demo-url-here.com)
 
 ## 🛠️ Technologies Used
 
-- **Frontend**: 
+- **Frontend**:
+
   - React 18 with TypeScript
   - Vite for fast development and building
   - Tailwind CSS for utility-first styling
@@ -40,12 +41,14 @@ Check out the live demo: [Live Demo](https://your-demo-url-here.com)
 ### Installation
 
 1. Clone the repository:
+
    ```bash
-   git clone https://github.com/hadisa/startUp.git
+   git clone git@github.com:hadisa/startUp.git
    cd startUp
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    # or
@@ -53,6 +56,7 @@ Check out the live demo: [Live Demo](https://your-demo-url-here.com)
    ```
 
 3. Start the development server:
+
    ```bash
    npm run dev
    # or
@@ -78,8 +82,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👩‍💻 Author
 
 - **Hadisa Norozi**
-  - GitHub: [@hadisa](https://github.com/hadisa)
-  - Portfolio: [Live Demo](https://your-demo-url-here.com)
+  - GitHub: [@hadisa](https://github.com/hadisa/startUp)
+  - Portfolio: [Live Demo](https://start-up-jade-nine.vercel.app/)
 
 ## 🤝 Contributing
 
@@ -91,7 +95,7 @@ If you find this project helpful, please consider giving it a ⭐ on GitHub!
 
 ## 📬 Contact
 
-For inquiries or collaborations, please reach out to [your-email@example.com](mailto:your-email@example.com)
+For inquiries or collaborations, please reach out to [hadisa.norozi@gmail.com](mailto:hadisa.norozi@gmail.com)
 
 ---
 
